@@ -37,6 +37,8 @@ from app.services import claims, entities, finance, messages
 from app.services.policy import get_policy, get_policy_by_version, save_policy
 from app.utils.money import format_money, split_money
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent
 CASES_PATH = ROOT / "cases.json"
 RESULTS_PATH = ROOT / "RESULTS.md"
